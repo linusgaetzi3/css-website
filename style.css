@@ -1,6 +1,5 @@
 body{
     display: flex;
-    flex: 1;
     font-family: "Roboto Thin", sans-serif;
 }
 a{
@@ -12,11 +11,14 @@ ul{
 button{
     background-color: #3882F6;
     color: #F9FAF8;
-    border: none;
     height: 30px;
     padding-right: 15px;
     padding-left: 15px;
     border-radius: 7px;
+    cursor: pointer;
+}
+.buttonoben{
+    border: none;
 }
 .oberste-gruppe{
     display: flex;
@@ -25,7 +27,6 @@ button{
     padding-bottom: 100px;
     padding-left: 100px;
     padding-right: 100px;
-    width: 100%;
 }
 .titel{
     font-size: 48px;
@@ -62,18 +63,99 @@ button{
 }
 .imageplaceholder{
     display: flex;
-    background-color: gray;
     justify-content: center;
     align-items: center;
     color: white;
     width: 600px;
+
 }
 .textobere{
     display: flex;
     flex-direction: column;
     max-width: 500px;
+    padding-right: 30px;
 }
 .container{
     display: flex;
+    flex-direction: column;
+    width: 100%;
     flex: 1;
+}
+.zweite-gruppe{
+    display: flex;
+    flex-direction: column;
+}
+.boxen{
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-shrink: 0;
+    gap: 30px;
+}
+.titel-zwei{
+    display: flex;
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 900;
+    justify-content: center;
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+.text{
+    display: flex;
+    padding-top: 20px;
+    text-align: center;
+}
+.item{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.dritte-gruppe{
+    display: flex;
+    background-color: #E5E7EB;
+    flex-direction: column;
+    padding-top: 100px;
+    padding-bottom: 100px;
+    margin-top: 50px;
+}
+.quote{
+    display: flex;
+    justify-content: center;
+    font-weight: 200;
+    font-size: 36px;
+    font-style: italic;
+}
+.author{
+    display: flex;
+    font-weight: bold;
+    justify-content: end;
+    margin-right: 420px;
+}
+.vierte-gruppe{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #3882F6;
+    margin: 100px;
+    padding: 50px;
+    border-radius: 10px;
+}
+.buttonunten{
+    border: 2px solid white;
+}
+.vierter-text{
+    display: flex;
+    flex-direction: column;
+    color: white;
+}
+.buttonunten-klasse{
+    padding: 30px;
+}
+.text-vier{
+    font-size: 24px;
+    font-weight: bold;
+}
+.text-vier-unten{
+    filter: contrast(70%);
 }
