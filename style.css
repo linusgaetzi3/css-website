@@ -99,11 +99,24 @@ html{
     flex-direction: column;
 }
 .boxen{
-    display: flex;
-    justify-content: center;
-    align-items: flex-start;
-    flex-shrink: 0;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
     gap: 30px;
+    padding: 0 40px;
+}
+@media (max-width: 1000px) {
+    .boxen {grid-template-columns: repeat(2, 1fr)}
+}
+@media (max-width: 600px) {
+    .boxen{grid-template-columns: 1fr}
+}
+.item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+.item:nth-child(2) img {
+    object-fit: contain;
 }
 .titel-zwei{
     display: flex;
