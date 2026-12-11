@@ -17,6 +17,9 @@ button{
     border-radius: 7px;
     cursor: pointer;
 }
+img{
+    border-radius: 8px;
+}
 .buttonoben{
     border: none;
 }
@@ -113,7 +116,7 @@ button{
 }
 .dritte-gruppe{
     display: flex;
-    background-color: #E5E7EB;
+    background-color: darkslateblue;
     flex-direction: column;
     padding-top: 100px;
     padding-bottom: 100px;
@@ -125,12 +128,14 @@ button{
     font-weight: 200;
     font-size: 36px;
     font-style: italic;
+    color: white;
+
 }
 .author{
     display: flex;
     font-weight: bold;
     justify-content: end;
-    margin-right: 420px;
+    color: white;
 }
 .vierte-gruppe{
     display: flex;
@@ -158,4 +163,18 @@ button{
 }
 .text-vier-unten{
     filter: contrast(70%);
+}
+.inhalt-dritter{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-self: center;
+    width: 500px;
+}
+.item img, button{
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.item img:hover, button:hover {
+    transform: translate(-5px);
+    box-shadow: 0 0 25px rgba(80, 130, 255, 0.8);
 }
