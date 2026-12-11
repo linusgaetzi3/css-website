@@ -1,6 +1,8 @@
 body{
     display: flex;
-    font-family: "Roboto Thin", sans-serif;
+    font-family: "Poppins", sans-serif;
+    background-color: #111827;
+    color: #E5E7EB;
 }
 a{
     text-decoration: none;
@@ -20,6 +22,12 @@ button{
 img{
     border-radius: 8px;
 }
+html{
+    scroll-behavior: smooth;
+}
+.titel, .titel-zwei, .headerlogo, .text-vier{
+    font-family: "Orbitron", sans-serif;
+}
 .buttonoben{
     border: none;
 }
@@ -35,6 +43,7 @@ img{
     font-size: 48px;
     color: #F9FAF8;
     font-weight: 900;
+    padding-bottom: 10px;
 }
 .headerlogo{
     font-size: 24px;
@@ -77,6 +86,7 @@ img{
     flex-direction: column;
     max-width: 500px;
     padding-right: 30px;
+    animation: einblenden 1s ease-out;
 }
 .container{
     display: flex;
@@ -116,11 +126,18 @@ img{
 }
 .dritte-gruppe{
     display: flex;
-    background-color: darkslateblue;
     flex-direction: column;
     padding-top: 100px;
     padding-bottom: 100px;
     margin-top: 50px;
+    background: linear-gradient(120deg,#1F2937, #483D8B, #3882F6, #483D8B);
+    background-size: 300% 300%;
+    animation: verlauf 8s ease-infinite;
+}
+@keyframes verlauf {
+    0% {background-position: 0% 50%;}
+    50% {background-position: 100% 50%;}
+    100%{background-position: 0% 50%;}
 }
 .quote{
     display: flex;
@@ -177,4 +194,70 @@ img{
 .item img:hover, button:hover {
     transform: translate(-5px);
     box-shadow: 0 0 25px rgba(80, 130, 255, 0.8);
+}
+
+.titel{
+    animation: glow 2s ease-in-out infinite alternate;
+}
+@keyframes glow {
+    from { text-shadow: 0 0 5px #4f7cff; }
+    to {text-shadow: 0 0 25px #4f7cff, 0 0 40px #7b3fff}
+}
+.textobere{
+    animation: einblenden 1s ease-out;
+}
+@keyframes einblenden {
+    from {opacity: 0; transform: translateY(30px)}
+    to {opacity: 1; transform: translateY(0)}
+}
+button:active{
+    transform: scale(0.95);
+}
+.vierte-gruppe{
+    transition: transform 0.3s;
+}
+.vierte-gruppe:hover{
+    transform: scale(1.02);
+}
+.text-vier{
+    animation: schweben 3s ease-in-out infinite;
+}
+@keyframes schweben {
+    0%, 100%{transform: translateY(0);}
+    50% {transform: translateY(-6px);}
+
+}
+.imageplaceholder{
+    animation: schweben 4s ease-in-out infinite;
+}
+.vierte-gruppe{
+    background: linear-gradient(90deg, #3882F6, #7b3fff, #3882F6);
+    background-size: 200% 100%;
+    animation: verlauf 4s linear infinite;
+}
+@keyframes verlauf {
+    from{background-position: 0% 0%;}
+    to{ background-position: -200% 0%;}
+}
+.buttonunten{
+    background-color: transparent;
+}
+.titel-zwei{
+    color: white;
+}
+.item{
+    background-color: #1F2937;
+    padding: 15px;
+    border-radius: 12px;
+}
+.links a{
+    display: inline-block;
+    transition: all 0.3s;
+}
+.links a:hover{
+    transform: translateY(-3px);
+    text-shadow: 0 0 10px rgba(80, 130, 255, 0.8);
+}
+.links a:active {
+    transform: scale(0.95);
 }
